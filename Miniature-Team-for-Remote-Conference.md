@@ -15,3 +15,7 @@ What if we add some functionality to our miniature figure in our desk?
 How about if we place a small screen?
 
 ![](https://i.paste.pics/254ec753b6cdff31bb6da65eb9230770.png)
+
+However, there still be some privacy concerns, so we could have emojis instead, look at how Vector Robot show emotions with his eyes
+
+![](https://si.wsj.net/public/resources/images/B3-CE679_201810_M_20181027103351.gif)  
