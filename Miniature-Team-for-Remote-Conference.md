@@ -1,0 +1,17 @@
+## Motivation
+
+These days when we are to stay healthy and work remotely, we have make great progress implementing a new technology and there is great team collaboration. Unfortunately, there is one part missing, that feeling of belonging that we feel when we are all sitting together working towards a common goal.
+
+## Consideration     
+
+We are an average team with daily standups, scrum boards and helpful team member willing to lend a hand when needed.
+Maybe this could be solved by setting a conference room that people could always join when they want "sit close" virtually, in this scenario is unrealistic that we are going to dedicate our limited screen resource to a conference that is going to be quite most of the time. 
+
+## Proposal 
+
+What if we add some functionality to our miniature figure in our desk?
+![](https://i.redd.it/crfpzaqrhdy11.jpg)
+
+How about if we place a small screen?
+
+![](https://i.paste.pics/254ec753b6cdff31bb6da65eb9230770.png)
