@@ -21,3 +21,13 @@ However, there still be some privacy concerns, so we could have emojis instead, 
 ![](https://si.wsj.net/public/resources/images/B3-CE679_201810_M_20181027103351.gif) 
 
 Would you like to have your team with miniature vinyls on your desk?   
+
+## Implementation
+
+After struggling getting the screen working with a 4 wires setup. It's finally alive
+![](https://photos.google.com/share/AF1QipPS-yMsBuqkLw6RxTaCXZwY5cVinLCl24ETqW90_4MSBRTdVbK5apQQI-j9NZa_aQ/photo/AF1QipOOO97hcjvXDgnRSuzpxTgDCJis9VUyvzwgiFVM?key=cmRUZlZHQmFscUlqNVh6NHRtNDZUZV96RjlCb29n) 
+
+## Next steps
+
+* Integrate to AWS IoT core 
+
