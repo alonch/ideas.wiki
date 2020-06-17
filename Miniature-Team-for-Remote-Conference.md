@@ -25,7 +25,7 @@ Would you like to have your team with miniature vinyls on your desk?
 ## Implementation
 
 After struggling getting the screen working with a 4 wires setup. It's finally alive
-![](https://photos.google.com/share/AF1QipPS-yMsBuqkLw6RxTaCXZwY5cVinLCl24ETqW90_4MSBRTdVbK5apQQI-j9NZa_aQ/photo/AF1QipOOO97hcjvXDgnRSuzpxTgDCJis9VUyvzwgiFVM?key=cmRUZlZHQmFscUlqNVh6NHRtNDZUZV96RjlCb29n) 
+![](https://lh3.googleusercontent.com/pw/ACtC-3cG9tesJxNiT9h-Yg84GwJvAm-Nepoh6QH6l-T64QGy5SIFExjqVIQESBJ5fsfymMVLKtT_0sGXUFfGtSo6pZxoCqhiEbgw0P7fmte7-lPawhEjoMdgQyJkC_aRJts1NB8u6sRFMmq2weTIDsCTht7DmA=w1916-h1436-no?authuser=0)
 
 ## Next steps
 
